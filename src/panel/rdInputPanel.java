@@ -1,7 +1,5 @@
 package panel;
 
-import javax.swing.JButton;
-
 /**
  *
  * @author Ognjen Sretenovic

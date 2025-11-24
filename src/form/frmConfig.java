@@ -2,7 +2,6 @@ package form;
 
 import domain.Settings;
 import main.Main;
-import panel.InputPanel;
 
 /**
  *
